@@ -1,0 +1,7 @@
+const express = require("express");
+const router = express.Router();
+const { crearCliente } = require("../controllers/clienteController");
+
+router.post("/registro", crearCliente);
+
+module.exports = router;

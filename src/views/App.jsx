@@ -1,18 +1,18 @@
 import React, { useState, useEffect } from "react";
 
 // Importa todas las páginas/vistas que usarás
-import Login from "./pages/login.jsx";
+import Login from "./pages/login.js";
 import Terminos from "./pages/terminos.jsx";
-import Privacidad from "./pages/privacidad.jsx";
-import DatosPersonales from "./pages/datos.jsx";
-import RegistroEmpleado from "./pages/registro.jsx";
-import RegistroCliente from "./pages/cliente.jsx";
-import Cliente from "./pages/cliente.jsx";
-import Admin from "./pages/admin.jsx";
-import Empleado from "./pages/empleado.jsx";
-import Nosotros from "./pages/nosotros.jsx";
-import ContactoEmpresaInfo from "./pages/contacto.jsx";
-import RecuperarContrasena from "./pages/recuperarContrasena.jsx";
+import Privacidad from "./pages/privacidad.js";
+import DatosPersonales from "./pages/datos.js";
+import RegistroEmpleado from "./pages/registro.js";
+import RegistroCliente from "./pages/cliente.js";
+import Cliente from "./pages/cliente.js";
+import Admin from "./pages/admin.js";
+import Empleado from "./pages/empleado.js";
+import Nosotros from "./pages/nosotros.js";
+import ContactoEmpresaInfo from "./pages/contacto.js";
+import RecuperarContrasena from "./pages/recuperarContrasena.js";
 
 // 👉 Nuevo componente Servicios
 function Servicios({ goBack }) {
